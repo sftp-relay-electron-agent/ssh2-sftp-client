@@ -1,4 +1,3 @@
-'use strict';
 const { Client } = require('ssh2');
 const fs = require('node:fs');
 const concat = require('concat-stream');
