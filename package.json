@@ -54,6 +54,6 @@
   },
   "dependencies": {
     "concat-stream": "^2.0.0",
-    "ssh2": "github:sftp-relay-electron-agent/ssh2#resume-fastxfer"
+    "ssh2": "github:sftp-relay-electron-agent/ssh2#cancellable-fastxfer"
   }
 }
